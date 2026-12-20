@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp">
+
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/player"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:background="#000000"
+        app:resize_mode="fit" />
+
+    <TextView android:id="@+id/status"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingTop="8dp" android:text="Video ka link paste karein" />
+
+    <EditText android:id="@+id/url"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="https://.../video.mp4 ya .m3u8"
+        android:inputType="textUri" android:maxLines="2" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/paste" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Paste" />
+        <Button android:id="@+id/play" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Play" />
+        <Button android:id="@+id/file" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="File" />
+    </LinearLayout>
+</LinearLayout>
